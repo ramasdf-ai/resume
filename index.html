@@ -2,12 +2,13 @@
 <html>
 
 <head>
-    <title>Assaf Dori</title>
+    <title>Rama Chavali</title>
+    <meta name="description" content="Rama Chavali - Enterprise Sales Engineer, cloud infrastructure and security." />
     <meta charset="utf-8" />
     <meta http-equiv="Content-type" content="text/html; charset=utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="shortcut icon" type="image/png" href="/favicon.png" />
-    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css"
+    <link rel="shortcut icon" type="image/png" href="favicon.png" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.3.1/dist/css/bootstrap.min.css"
         integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
     <link rel="stylesheet" type="text/css" href="resume.css" media="screen" />
     <style type="text/css">
@@ -25,22 +26,20 @@
     <div>
         <div>
             <hr style="border-color:white; border-width:1px" />
-            <center><strong>Hi, my name is Assaf Dori.</strong></center>
-            <center>I'm a self-taught DevOps Engineer. Worked at Siemplify,
-                Google and currently at Bulwarx. Visit <a href="https://github.com/assafdori/resume-app-iac"
-                    target="_blank">here</a> to learn how this website got deployed.</center>
+            <center><strong>Hi, I'm Rama Chavali.</strong></center>
+            <center>Enterprise Sales Engineer and Account Technical Leader. Cloud infrastructure, security, and
+                compliance, with 14+ years of hands-on engineering behind it. Minneapolis, MN.</center>
             <hr style="border-color:white; border-width:1px" />
-            </p>
         </div>
 
         <div id="resume-container">
             <div id="executed_commands">
-                <div>Note: Enter <i>help</i> to see all available commands.</div>
+                <div>Note: Enter <i>help</i> to see all available commands. New here? Try <i>blog</i>.</div>
             </div>
 
             <div id="command-line">
-                <span>guest@assafdori.com~$:</span>
-                <input type="text" autofocus="autofocus" id="command" />
+                <span>guest@rama~$:</span>
+                <input type="text" autofocus="autofocus" id="command" aria-label="command" />
             </div>
         </div>
     </div>
@@ -52,17 +51,16 @@
         <p></p>
         <div><strong>About Me</strong></div>
         <p></p>
-        <div>I am a dedicated IT, Security & Operations Engineer with a proven track record spanning 3 years. Proficient
-            in network
-            administration, system troubleshooting, and security
-            maintenance, with a robust background in cloud infrastructure, virtualization, and basic scripting
-            languages. Aiming to transition into a dynamic DevOps role,
-            leveraging skills in optimizing IT and Security Operations to deliver innovative solutions and foster
-            business growth. Committed to staying at the forefront of
-            technology trends and continuous self-improvement, or shall I say, continuous integration.</div>
+        <div>Enterprise sales engineer and Account Technical Leader with 3+ years of quota-carrying pre-sales across
+            enterprise and mid-market accounts, built on 14+ years of hands-on infrastructure, DevOps, and compliance
+            engineering. I win technical decisions through discovery, demos, POCs, and RFP/RFI responses, and build
+            credibility from practitioners to the C-suite. I've lived the buyer's side of security and compliance:
+            FedRAMP/FISMA security-posture automation for CMS Cloud and PCI DSS compliance tooling at Rackspace.</div>
         <div>
             <ul>
-
+                <li>AWS Certified Solutions Architect</li>
+                <li>HashiCorp Certified: Terraform Associate &amp; Vault Associate</li>
+                <li>AWS Partner: Technical Accreditation</li>
             </ul>
         </div>
     </div>
@@ -74,101 +72,68 @@
         <p></p>
         <div>
             <ul>
-                <li><strong>DevOps Professional, Technion, 2024-2025</strong></li>
-                <p style="margin: 0">Gained expertise in Docker, Kubernetes, Ansible, GitOps, Jenkins, Terraform,
-                    Elasticsearch, AWS, Prometheus, Grafana & Alertmanager</p>
-
-                <li><strong>Security Expert, Technion, 2021-2022</strong></li>
-                <p style="margin: 0">Gained expertise in MCSA, CCNA, CCSA, LPI, Penetration Testing and SIEM/SOC
-                    operations.</p>
+                <li><strong>B.S., Computer Information Systems, University of Houston, 2009</strong></li>
             </ul>
         </div>
     </div>
 
-    <!-- 3. Projects  -->
-    <div id="projects">
-        <p></p>
-        <div><strong>Projects</strong></div>
-        <p></p>
-        <div>
-            <ul>
-                <li><strong><a href="https://github.com/assafdori/resume-app" target="_blank">CLI Resume</a></strong>
-                    - This project stands as a testament of my DevOps expertise. <br>
-                    It serves you this static website as my portfolio, with it's code version-controlled in <a
-                        href="https://github.com/assafdori/resume-app" target="_blank">here</a>.
-                    The entire infrastructure is managed through Infrastructure-as-Code (IaC), version-controlled in <a
-                        href="https://github.com/assafdori/resume-app-iac" target="_blank">here</a>.
-                    The web server operates within a container, while infrastructure is orchestrated using Docker,
-                    Docker Compose, Jenkins, Terraform and Ansible.
-                    On the server side, various AWS services are configured such as Application Load Balancer &
-                    Listeners, Route 53, ACM (SSL), EC2 and more.
-                    Monitoring, visibility and alerting are handled by Prometheus, Grafana & Alert Manager.
-                    Once triggered by a Git event in the application's repository, the entire build, test and deploy
-                    proccesses operate without requiring manual intervention.</li>
-                <li><strong><a href="https://github.com/assafdori/im-hungry" target="_blank">I'm Hungry</a></strong>
-                    - Developed a web application that is built on Python. It asks for an input from the user, then
-                    sends it as an API request to Wolt databases and returns if venue is open or closed for orders.</li>
-                <li><strong><a href="https://github.com/assafdori/bypass-mdm" target="_blank">Bypass MDM</a></strong>
-                    - Developed a Shell script that allows you to configure an organization-locked Mac as a standalone
-                    computer, rather than organizational locked
-                    with company policies enforced. It creates a temporary local Admin user, intercepts the connection
-                    to Apple MDM servers and blocks them. Developed for educational purposes only & for proof of
-                    concept.</li>
-            </ul>
-        </div>
-    </div>
-
-    <!-- 4. Experience  -->
+    <!-- 3. Experience  -->
     <div id="experience">
         <p></p>
         <div><strong>Experience</strong></div>
         <p></p>
         <div>
             <ul>
-                <li><strong>Infrastructure Professional Services - Bulwarx, 2024 - present</strong></li>
-                <p>Deployed and configured security applications for diverse clients, leveraging infrastructure
-                    knowledge for seamless integration. Utilized networking protocols and REST APIs to enable smooth
-                    data exchange and interoperability. Implemented cryptographic solutions for enhanced data protection
-                    and contributed to the development of security policies for compliance and strengthened security
-                    posture. Provided technical support during application deployment, optimizing performance and
-                    addressing client concerns.</p>
-                <li><strong>Technical Operations Engineer — Google, 2022-2024</strong></li>
-                <p>Demonstrated expertise in GCP/AWS services, networking, and security, implementing robust cloud
-                    solutions to optimize infrastructure and enhance system resilience. Responded to and mitigated cloud
-                    security alerts across AWS & GCP, ensuring a proactive and secure environment, while fostering rapid
-                    learning and adaptation to new technologies, and providing tailored technical solutions to
-                    employees, enhancing cross-departmental collaboration and technology adoption.</p>
-                <li><strong>IT Engineer, Siemplify, 2021-2022</strong></li>
-                <p>Enhanced server and network security through proactive monitoring and regular maintenance, ensuring
-                    optimal performance and resilience. Streamlined onboarding and offboarding processes to facilitate
-                    smooth transitions and minimize operational friction. Spearheaded a comprehensive security awareness
-                    program, instilling cybersecurity best practices and fostering a culture of vigilance within the
-                    organization.</p>
+                <li><strong>Account Technical Leader, IBM (via HashiCorp acquisition), Mar 2026 - present</strong></li>
+                <p>Technical lead for two strategic Midwest healthcare payer and PBM accounts. Advise CIO/CTO-level
+                    stakeholders and enterprise architects, run QBRs, and drive $4M+ in qualified pipeline. Architect
+                    solutions across Terraform, Vault, and IBM Quantum Safe. Guided design of a conversational AI care-plan
+                    experience that raised patient-provider engagement 35% in initial trials.</p>
+                <li><strong>Solutions Engineer, Strategic (Midwest), HashiCorp, Jul 2024 - Mar 2026</strong></li>
+                <p>Accelerated $8.9M in multi-touch pipeline in FY25 across Vault, Boundary, and Terraform. Secured
+                    technical wins through custom demos, POCs, and RFP/RFI responses. Led 12+ technical workshops and
+                    built feature assets adopted across the field.</p>
+                <li><strong>Solutions Consultant, Mid-Market, New Relic, Dec 2022 - Apr 2024</strong></li>
+                <p>Pre- and post-sales technical lead: four contracts totaling ~$400K ARR in H2 FY24 and 10%+ YoY growth.
+                    Won 2 quarterly SPIFFs with AE partners.</p>
+                <li><strong>Site Reliability / DevOps Engineer, CMS Cloud ITOPS, Nava PBC, Jun 2020 - Nov 2022</strong></li>
+                <p>Built security-posture automation enabling FedRAMP and FISMA accreditation in CMS Cloud. Modernized
+                    patching across 100+ AWS accounts down to three inputs. Migrated SaaS services to SAML2 SSO and raised
+                    observability to 99.9% with IaC monitoring.</p>
+                <li><strong>Trading DevOps Engineer, Bridgefront Capital (startup), Nov 2018 - Mar 2020</strong></li>
+                <p>Ran trading platforms for global markets at a sub-25-person prop trading firm. Cut new-hire ramp to
+                    under a month and tuned HPC clusters on AWS.</p>
+                <li><strong>Infrastructure Operations Engineer II, Rackspace, Mar 2017 - Nov 2018</strong></li>
+                <p>Kept global infrastructure PCI DSS compliant. Deployed 400+ certificates in two months replacing SHA-1
+                    and distrusted CAs, and cut on-call alert volume 70%+ with auto-remediation.</p>
+                <li><strong>Unix Server Administrator / Oracle DBA, USAA, 2009 - 2015</strong></li>
+                <p>Designed 9-node Oracle Data Guard / RAC clusters for brokerage DR across seven lines of business.</p>
             </ul>
         </div>
     </div>
 
-    <!-- 5. Skills  -->
+    <!-- 4. Skills  -->
     <div id="skills">
         <div><strong>Technical Skills</strong></div>
         <div>
             <ul>
-                <li><strong>Languages</strong> - Python, Bash, Groovy</li>
-                <li><strong>Cloud Computing</strong> - AWS, GCP</li>
-                <li><strong>Operating Systems & Virtualization</strong> - Linux, Mac, VMWare</li>
-                <li><strong>Containerization and Orchestration</strong> - Docker, Podman, Kubernetes</li>
-                <li><strong>Continuous Integration and Continuous Deployment</strong> - Jenkins, GitHub Actions</li>
-                <li><strong>Infrastructure as Code</strong> - Terraform, OpenTofu</li>
-                <li><strong>Package Management</strong> - Ansible, Helm</li>
-                <li><strong>Monitoring and Observability</strong> - Prometheus, Grafana, Alertmanager, Elastic Stack</li>
+                <li><strong>Security &amp; Compliance</strong> - HashiCorp Vault, Boundary, IAM, SAML2/SSO, IBM Quantum Safe, PCI DSS, FedRAMP, FISMA</li>
+                <li><strong>Cloud &amp; Platforms</strong> - AWS, GCP, Red Hat OpenShift, Nomad, VMware ESXi</li>
+                <li><strong>IaC, DevOps &amp; SDLC</strong> - Terraform, Packer, Ansible, Jenkins, GitHub Enterprise, CI/CD</li>
+                <li><strong>Languages &amp; Integration</strong> - Python, Bash, REST APIs, MCP, agentic AI workflows</li>
+                <li><strong>Observability &amp; Data</strong> - New Relic, Splunk, Zabbix, Oracle RAC/Data Guard, IBM DB2</li>
+                <li><strong>Sales Methodology</strong> - MEDDPICC, Command of the Message, mutual action plans, value engineering</li>
             </ul>
         </div>
+    </div>
 
-        <div><strong>Certifications</strong></div>
+    <!-- 5. Blog -->
+    <div id="blog">
+        <p></p>
+        <div><strong>Blog</strong></div>
         <div>
             <ul>
-                <li><strong>Technion DevOps Professional - 2025</strong></li>
-                <li><strong>Technion Certified Security Expert - 2022</strong></li>
+                <li><a href="blog/hello-world.html">Hello, world: why a terminal resume</a> - Dec 2026</li>
             </ul>
         </div>
     </div>
@@ -176,12 +141,10 @@
     <!-- 6. Contact  -->
     <div id="contact">
         <p>
-            Email: <a href="mailto:assafxdori@gmail.com" target="_blank">assafxdori@gmail.com</a><br>
-            LinkedIn: <a href="https://www.linkedin.com/in/assafdori/"
-                target="_blank">https://www.linkedin.com/in/assafdori</a><br>
-            Github: <a href="https://github.com/assafdori" target="_blank">https://github.com/assafdori</a><br>
-            Docker Hub: <a href="https://hub.docker.com/u/asixl" target="_blank">https://hub.docker.com/u/asixl</a><br>
-            Medium: <a href="https://medium.com/@assafxdori" target="_blank">https://medium.com/@assafxdori</a><br> 
+            Email: <a href="mailto:ramadchavali@gmail.com" target="_blank">ramadchavali@gmail.com</a><br>
+            LinkedIn: <a href="https://www.linkedin.com/in/ramachavali" target="_blank">linkedin.com/in/ramachavali</a><br>
+            Credly: <a href="https://www.credly.com/users/rama-chavali" target="_blank">credly.com/users/rama-chavali</a><br>
+            GitHub: <a href="https://github.com/ramasdf-ai" target="_blank">github.com/ramasdf-ai</a><br>
         </p>
     </div>
 
@@ -206,8 +169,7 @@
             ------------------ <br>
             Built-in Commands <br>
             ------------------ <br>
-            <p>whoami, skills, projects, experience, education, status,
-                contact, download, clear</p>
+            <p>whoami, experience, skills, education, blog, contact, download, clear</p>
         </div>
     </div>
     <!-- Resume sections end -->
