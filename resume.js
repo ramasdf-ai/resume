@@ -1,7 +1,7 @@
 // Store all executed commmands
 var cmd_list = [];
 var cmd_index = 0;
-var available_cmd = ["whoami", "skills", "projects", "experience", "education", "contact", "status", "download", "help", "clear"];
+var available_cmd = ["whoami", "experience", "skills", "education", "blog", "contact", "download", "help", "clear"];
 
 // Get the input field
 var cmd = document.getElementById("command");
@@ -48,9 +48,6 @@ function run_command(){
         element = document.getElementById('error');
     } else if (input == 'download') {
         window.open('./resume.pdf', '_blank');
-    } else if (input == 'status') { // New condition for the "status" command
-        window.open('https://status.assafdori.com', '_blank');
-        return; // Exit the function after opening the new tab
     } else if (input == 'clear') {
         clear_console();
         return;

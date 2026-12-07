@@ -1,12 +1,13 @@
 #command{
     width: 300px;
+    max-width: 60vw;
     border: 0px;
     background-color: black;
     color: #CCC5B9;
     outline-width: 0;
 }
 
-#whoami, #education, #projects, #experience, #skills, #contact, #connect, #error, #help, #download{
+#whoami, #education, #blog, #experience, #skills, #contact, #connect, #error, #help, #download{
     display:none;
 }
 
